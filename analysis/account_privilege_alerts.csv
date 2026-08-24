@@ -1,0 +1,3 @@
+AlertType,Severity,Timestamp,Computer,Username,SourceIP,EventID,Indicators,Description
+Special Privileges Assigned,HIGH,2026-08-24 09:20:15,WIN-SOC01,admin,10.10.10.50,4672,Windows Event ID 4672,Special privileges were assigned to a logon session.
+New User Account Created,HIGH,2026-08-24 09:27:14,WIN-SOC01,admin,10.10.10.50,4720,Windows Event ID 4720,A new Windows user account was created.

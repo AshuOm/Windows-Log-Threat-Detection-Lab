@@ -1,0 +1,6 @@
+AlertType,Severity,RiskScore,Priority,Username,SourceIP,TechniqueID,Technique,Tactic,Rationale
+Possible Account Compromise,HIGH,100,CRITICAL,admin,10.10.10.50,T1110,Brute Force,Credential Access,Multiple failed authentication attempts followed by successful authentication.
+Suspicious PowerShell Execution,MEDIUM,55,MEDIUM,admin,10.10.10.50,T1059.001,PowerShell,Execution,PowerShell command execution containing suspicious command-line characteristics.
+Suspicious PowerShell Execution,MEDIUM,55,MEDIUM,admin,10.10.10.50,T1059.001,PowerShell,Execution,PowerShell command execution containing suspicious command-line characteristics.
+Special Privileges Assigned,HIGH,85,CRITICAL,admin,10.10.10.50,T1078,Valid Accounts,Defense Evasion / Persistence / Privilege,Privileged logon activity should be investigated for potential misuse of authorized credentials.
+New User Account Created,HIGH,80,CRITICAL,admin,10.10.10.50,T1136,Create Account,Persistence,Creation of a new user account may indicate attempted persistence.

@@ -1,0 +1,6 @@
+AlertType,Severity,RiskScore,Priority,Timestamp,Username,SourceIP,Indicators,Description
+Possible Account Compromise,HIGH,100,CRITICAL,2026-08-24 09:12:56,admin,10.10.10.50,Failed attempts: 5; Successful login after failures: Yes,"5 failed login attempts from 10.10.10.50 against account admin, followed by a successful login."
+Suspicious PowerShell Execution,MEDIUM,55,MEDIUM,2026-08-24 09:24:31,admin,10.10.10.50,Execution Policy Bypass,PowerShell execution contains suspicious command-line characteristics.
+Suspicious PowerShell Execution,MEDIUM,55,MEDIUM,2026-08-24 09:25:02,admin,10.10.10.50,Encoded PowerShell command,PowerShell execution contains suspicious command-line characteristics.
+Special Privileges Assigned,HIGH,85,CRITICAL,2026-08-24 09:20:15,admin,10.10.10.50,Windows Event ID 4672,Special privileges were assigned to a logon session.
+New User Account Created,HIGH,80,CRITICAL,2026-08-24 09:27:14,admin,10.10.10.50,Windows Event ID 4720,A new Windows user account was created.

@@ -1,0 +1,3 @@
+AlertType,Severity,Timestamp,Computer,Username,SourceIP,ProcessName,CommandLine,Indicators,Description
+Suspicious PowerShell Execution,MEDIUM,2026-08-24 09:24:31,WIN-SOC01,admin,10.10.10.50,powershell.exe,powershell.exe -NoProfile -ExecutionPolicy Bypass -Command Get-Process,Execution Policy Bypass,PowerShell execution contains suspicious command-line characteristics.
+Suspicious PowerShell Execution,MEDIUM,2026-08-24 09:25:02,WIN-SOC01,admin,10.10.10.50,powershell.exe,powershell.exe -EncodedCommand SQBFAFgA,Encoded PowerShell command,PowerShell execution contains suspicious command-line characteristics.

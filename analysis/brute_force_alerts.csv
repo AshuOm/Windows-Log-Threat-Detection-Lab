@@ -1,0 +1,2 @@
+AlertType,Severity,Username,SourceIP,FailureCount,FirstFailure,LastFailure,SuccessfulLoginAfterFailures,SuccessTime,Description
+Possible Account Compromise,HIGH,admin,10.10.10.50,5,2026-08-24 09:12:44,2026-08-24 09:12:56,Yes,2026-08-24 09:13:08,"5 failed login attempts from 10.10.10.50 against account admin, followed by a successful login."

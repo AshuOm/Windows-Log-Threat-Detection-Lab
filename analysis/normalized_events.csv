@@ -1,0 +1,16 @@
+Timestamp,EventID,EventName,Computer,Username,SourceIP,LogonType,ProcessName,CommandLine,Description
+2026-08-24 09:01:12,4624,Successful Logon,WIN-SOC01,ashutosh,192.168.1.25,2,,,Successful interactive logon
+2026-08-24 09:12:44,4625,Failed Logon,WIN-SOC01,admin,10.10.10.50,10,,,Failed network logon attempt
+2026-08-24 09:12:47,4625,Failed Logon,WIN-SOC01,admin,10.10.10.50,10,,,Failed network logon attempt
+2026-08-24 09:12:50,4625,Failed Logon,WIN-SOC01,admin,10.10.10.50,10,,,Failed network logon attempt
+2026-08-24 09:12:53,4625,Failed Logon,WIN-SOC01,admin,10.10.10.50,10,,,Failed network logon attempt
+2026-08-24 09:12:56,4625,Failed Logon,WIN-SOC01,admin,10.10.10.50,10,,,Failed network logon attempt
+2026-08-24 09:13:08,4624,Successful Logon,WIN-SOC01,admin,10.10.10.50,10,,,Successful network logon after multiple failures
+2026-08-24 09:20:15,4672,Special Privileges Assigned,WIN-SOC01,admin,10.10.10.50,,,,Special privileges assigned to new logon
+2026-08-24 09:24:31,4688,Process Creation,WIN-SOC01,admin,10.10.10.50,,powershell.exe,powershell.exe -NoProfile -ExecutionPolicy Bypass -Command Get-Process,PowerShell process created
+2026-08-24 09:25:02,4688,Process Creation,WIN-SOC01,admin,10.10.10.50,,powershell.exe,powershell.exe -EncodedCommand SQBFAFgA,Encoded PowerShell command detected
+2026-08-24 09:27:14,4720,User Account Created,WIN-SOC01,admin,10.10.10.50,,,,New local user account created
+2026-08-24 09:29:45,4624,Successful Logon,WIN-SOC01,ashutosh,192.168.1.25,2,,,Successful interactive logon
+2026-08-24 09:35:10,4688,Process Creation,WIN-SOC01,ashutosh,192.168.1.25,,notepad.exe,notepad.exe,Normal process creation
+2026-08-24 09:42:18,4625,Failed Logon,WIN-SOC01,testuser,10.10.10.75,10,,,Failed network logon attempt
+2026-08-24 09:42:21,4625,Failed Logon,WIN-SOC01,testuser,10.10.10.75,10,,,Failed network logon attempt
